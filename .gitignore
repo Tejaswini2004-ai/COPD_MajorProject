@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+__pycache__/
+
+# Large model files
+*.h5
+*.ckpt
+
+# Dataset folders
+data/
+
+# OS / IDE files
+*.DS_Store
+.vscode/
+Thumbs.db
